@@ -1,0 +1,6 @@
+from_stage,to_stage,prob
+Stage1,Stage1,0.55
+Stage1,Stage2,0.45
+Stage2,Stage2,0.4
+Stage2,Stage3,0.6
+Stage3,Stage3,1

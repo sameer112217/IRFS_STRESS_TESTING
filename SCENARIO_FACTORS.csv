@@ -1,0 +1,4 @@
+scenario,ead_mult,rw_mult
+BASE,1,1
+ADVERSE,1.05,1.1
+SEVERE,1.1,1.2

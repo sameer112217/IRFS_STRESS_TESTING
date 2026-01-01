@@ -1,0 +1,4 @@
+scenario,gdp_shock,unemp_shock,rate_shock,infl_shock
+BASE,0,0,0,0
+ADVERSE,-2,2,1,1.5
+SEVERE,-4,4,2,3

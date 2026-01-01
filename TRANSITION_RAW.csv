@@ -1,0 +1,6 @@
+stage_t0,stage_t1,COUNT,PERCENT
+Stage1,Stage1,7,35
+Stage1,Stage2,4,20
+Stage2,Stage2,3,15
+Stage2,Stage3,5,25
+Stage3,Stage3,1,5

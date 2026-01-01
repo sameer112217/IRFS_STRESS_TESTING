@@ -1,0 +1,2 @@
+run_id,run_type,scenario,model_version,approved_by,data_cutoff,run_timestamp
+RUN_31DEC25:23:30,IFRS9_STRESS_CAPITAL,SEVERE,CR_v4.1,CRO_OFFICE,31DEC2022,31DEC2025:23:30:35

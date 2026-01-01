@@ -1,0 +1,4 @@
+scenario,pd_multiplier,lgd_uplift
+Baseline,1,0
+Moderate,1.6,0.1
+Severe,2.8,0.2

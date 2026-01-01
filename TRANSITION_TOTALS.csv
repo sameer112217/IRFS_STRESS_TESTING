@@ -1,0 +1,10 @@
+scenario,from_stage,total_prob
+Baseline,Stage1,1
+Baseline,Stage2,1
+Baseline,Stage3,1
+Moderate,Stage1,1.0909090909
+Moderate,Stage2,1.1875
+Moderate,Stage3,1
+Severe,Stage1,1.2181818182
+Severe,Stage2,1.5
+Severe,Stage3,1

@@ -1,0 +1,4 @@
+scenario,total_rwa,total_ecl,cet1_capital,cet1_ratio,action,rwa_after_action,cet1_ratio_post_action
+ADVERSE,"251,637,815.03","62,759.22","26,081,640.78",10.36,NO_ACTION,"251,637,815.03",10.36
+BASE,"217,868,238.12","44,087.97","26,100,312.04",11.98,NO_ACTION,"217,868,238.12",11.98
+SEVERE,"287,586,074.32","83,943.49","26,060,456.51",9.06,RWA_REDUCTION,"273,206,770.60",9.54

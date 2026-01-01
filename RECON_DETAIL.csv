@@ -1,0 +1,6 @@
+loan_id,product,stage_risk,stage_finance,ead,pd_12m,lgd,ecl_risk_calc,ecl_finance,rwa,recon_status
+L001,Mortgage,1,1,500000,0.012,0.2,"1,200.00",1200,175000,OK
+L002,PersonalLoan,1,1,120000,0.048,0.55,"3,168.00",3168,90000,OK
+L003,AutoLoan,2,2,200000,0.026,0.4,"2,080.00",20800,150000,ECL_VARIANCE_HIGH
+L004,SMELoan,2,2,750000,0.062,0.6,"27,900.00",83700,750000,ECL_VARIANCE_HIGH
+L005,CreditCard,3,3,90000,0.085,0.75,"5,737.50",67500,90000,ECL_VARIANCE_HIGH

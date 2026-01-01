@@ -1,0 +1,16 @@
+from_stage,to_stage,transition_prob,scenario,adj_prob
+Stage1,Stage1,63.6364%,Baseline,63.6364%
+Stage1,Stage1,63.6364%,Moderate,63.6364%
+Stage1,Stage1,63.6364%,Severe,63.6364%
+Stage1,Stage2,36.3636%,Baseline,36.3636%
+Stage1,Stage2,36.3636%,Moderate,45.4545%
+Stage1,Stage2,36.3636%,Severe,58.1818%
+Stage2,Stage2,37.5000%,Baseline,37.5000%
+Stage2,Stage2,37.5000%,Moderate,37.5000%
+Stage2,Stage2,37.5000%,Severe,37.5000%
+Stage2,Stage3,62.5000%,Baseline,62.5000%
+Stage2,Stage3,62.5000%,Moderate,81.2500%
+Stage2,Stage3,62.5000%,Severe,112.5000%
+Stage3,Stage3,100.0000%,Baseline,100.0000%
+Stage3,Stage3,100.0000%,Moderate,100.0000%
+Stage3,Stage3,100.0000%,Severe,100.0000%

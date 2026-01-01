@@ -1,0 +1,16 @@
+scenario,from_stage,to_stage,final_prob
+Baseline,Stage1,Stage1,63.6364%
+Baseline,Stage1,Stage2,36.3636%
+Baseline,Stage2,Stage2,37.5000%
+Baseline,Stage2,Stage3,62.5000%
+Baseline,Stage3,Stage3,100.0000%
+Moderate,Stage1,Stage1,58.3333%
+Moderate,Stage1,Stage2,41.6667%
+Moderate,Stage2,Stage2,31.5789%
+Moderate,Stage2,Stage3,68.4211%
+Moderate,Stage3,Stage3,100.0000%
+Severe,Stage1,Stage1,52.2388%
+Severe,Stage1,Stage2,47.7612%
+Severe,Stage2,Stage2,25.0000%
+Severe,Stage2,Stage3,75.0000%
+Severe,Stage3,Stage3,100.0000%

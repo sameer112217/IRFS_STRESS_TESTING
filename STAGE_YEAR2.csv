@@ -1,0 +1,16 @@
+loan_id,stage,stage_prob,year
+L001,Stage1,0.3025,2
+L001,Stage2,0.2475,2
+L002,Stage1,0.3025,2
+L002,Stage2,0.2475,2
+L001,Stage2,0.18,2
+L001,Stage3,0.27,2
+L002,Stage2,0.18,2
+L002,Stage3,0.27,2
+L003,Stage2,0.16,2
+L003,Stage3,0.24,2
+L004,Stage2,0.16,2
+L004,Stage3,0.24,2
+L003,Stage3,0.6,2
+L004,Stage3,0.6,2
+L005,Stage3,1,2

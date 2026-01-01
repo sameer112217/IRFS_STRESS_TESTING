@@ -1,0 +1,7 @@
+step_name,description
+PD_CALC,"""PD"
+LGD_CALC,"""LGD"
+ECL_CALC,"""IFRS9"
+STRESS_MAP,"""Scenario"
+RWA_CALC,"""Basel"
+RECON,"""Risk-Finance-Capital"

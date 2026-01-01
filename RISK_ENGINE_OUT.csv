@@ -1,0 +1,6 @@
+loan_id,product,stage,ead,pd_12m,lgd
+L001,Mortgage,1,500000,0.012,0.2
+L002,PersonalLoan,1,120000,0.048,0.55
+L003,AutoLoan,2,200000,0.026,0.4
+L004,SMELoan,2,750000,0.062,0.6
+L005,CreditCard,3,90000,0.085,0.75
